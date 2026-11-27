@@ -14,7 +14,7 @@ Most of this code is private (it belongs to my employers). What is public:
 | Project | What it is | Built with |
 |---|---|---|
 | [Portfolio](https://github.com/kunnu223/portfolio-monorepo) · [live](https://kunalkumawat.vercel.app) | A 3D island you drive a robot around; every place opens part of my work | Next.js, React Three Fiber, TypeScript |
-| Stock Assist · [live](https://stock-assist-web.vercel.app) | Reads Nifty 100 stocks with technical indicators and two LLMs side by side | React, Node.js, Groq, Gemini |
+| [Stock Assist](https://github.com/kunnu223/stock-assist-nse) · [live](https://stock-assist-web.vercel.app) | NSE stock research: an honest backtest write-up (three ideas that failed, one momentum portfolio that held up on unseen years), plus a dashboard with indicators and two LLMs side by side | TypeScript, Next.js, Node.js, Vitest |
 
 ### Stack
 
