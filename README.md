@@ -2,7 +2,7 @@
 
 Full-stack engineer from Surat, India. I build **AI agents and LLM features that run in production**, and the payment and integration back ends behind them. Node.js, TypeScript, React, Next.js.
 
-**Portfolio:** [kunalkumawat.vercel.app](https://kunalkumawat.vercel.app) · **LinkedIn:** [kunal-kumawat](https://www.linkedin.com/in/kunal-kumawat-7b99061ba/) · **Email:** kunalkumawat223@gmail.com
+**Portfolio:** [kunalkumawat.vercel.app](https://kunalkumawat.vercel.app) · **LinkedIn:** [kunalkumawat-dev](https://www.linkedin.com/in/kunalkumawat-dev/) · **Email:** kunalkumawat223@gmail.com
 
 ### What I work on
 
